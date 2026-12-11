@@ -1,4 +1,7 @@
+
 # 👋 Hi, I'm Abdullah Ali
+
+### 🎬 Video Editor | Visual Storytelling | Post-Production | Full-Stack Development Enthusiast
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/imabd456)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:abdullahyamin456@gmail.com)
@@ -6,81 +9,108 @@
 
 ---
 
-## 💻 About Me
+## 🎬 About Me
 
-I'm a **full-stack developer** at **Crescentic Digital**, building TypeScript backends with **Node.js, Hono and Bun**, REST and GraphQL APIs, real-time features with WebSockets and Firebase, and event-driven workers with **Redis and RabbitMQ**. On the frontend I work with **React, Next.js and Tailwind CSS**.
+I'm a **Video Editor** passionate about transforming raw footage into engaging, polished, and visually compelling content.
 
-I also build AI-powered features with LLM APIs and LangChain, and I ship through **Docker, Kubernetes and GitHub Actions** so releases are repeatable.
+My editing approach goes beyond cuts and transitions. I focus on storytelling, pacing, visual flow, sound design, and audience retention to create videos that communicate effectively and keep viewers engaged.
 
-I'm finishing my **BS in Software Engineering at MAJU** and I'm open to **remote full-time full-stack roles**.
+### 🎥 What I Do
 
----
+- YouTube Long-Form Video Editing
+- YouTube Shorts, Instagram Reels & TikTok
+- Podcast & Interview Editing
+- Talking-Head & Personal Brand Videos
+- Motion Graphics & Visual Enhancements
+- Sound Design & Audio Enhancement
+- Color Correction & Color Grading
+- Video Post-Production
 
-## 🚀 Featured Projects
-
-### 📱 [Noor – Islamic Life Assistant](https://github.com/abdul7y/noor_app)
-Offline-first cross-platform app for daily utility tracking.
-`React Native` `TypeScript` `SQLite` `FastAPI`
-
-### 🥘 [Spice&Grill](https://github.com/abdul7y/Spice-Grill)
-Food ordering platform with JWT auth, a user dashboard and an admin panel.
-`MongoDB` `Express` `React` `Node.js`
-
-### 🕶️ AR Space
-Augmented reality platform with five modes, AI document analysis and multiplayer collaboration.
-`Unity` `C#` `ARCore/ARKit` `Photon` `DeepSeek` `Google ML Kit`
-
-### 🔁 CI/CD Pipeline for a MERN App
-Dockerized React + Express app with automated tests and builds, deployed to Kubernetes (Minikube) with zero-downtime rollout.
-`Docker` `GitHub Actions` `Kubernetes`
-
-### ☁️ Static Hosting on AWS
-React frontend hosted on S3 with SSL, versioning and global delivery through CloudFront.
-`AWS S3` `CloudFront`
+I enjoy collaborating with content creators, businesses, agencies, and brands to turn creative ideas into professionally finished videos.
 
 ---
 
-## 🛠️ Tech Stack
+## 🎞️ Creative Interests
 
-**Languages:** TypeScript · JavaScript · Python · SQL · PHP
+- Storytelling & Narrative Editing
+- Audience Retention & Engagement
+- Cinematic Video Editing
+- Motion Graphics & Animation
+- Content Repurposing
+- Social Media Content Production
+- Creative Direction
+- Visual Communication
 
-**Frontend:** React.js · Next.js · React Native · Tailwind CSS · HTML5 · CSS3
+---
 
-**Backend:** Node.js · Hono · Express.js · FastAPI · REST · GraphQL · WebSockets · Webhooks
+## 💻 Full-Stack Development Background
 
-**Databases:** PostgreSQL · MySQL · MongoDB · SQLite · Redis · Prisma · SQLAlchemy
+Alongside video editing, I have a strong interest and background in full-stack development, modern web technologies, and AI-powered applications.
 
-**Auth & Security:** JWT · OAuth · HttpOnly Cookies · RBAC · Argon2
+**Frontend:** React.js · Next.js · TypeScript · Tailwind CSS
 
-**Queues & Automation:** RabbitMQ · Redis · Background workers · Cron jobs
+**Backend:** Node.js · Express.js · Hono · FastAPI
 
-**AI:** LLM APIs · LangChain · RAG fundamentals
+**Databases:** PostgreSQL · MongoDB · MySQL · Redis
 
-**DevOps & Cloud:** Docker · Kubernetes · GitHub Actions · CI/CD · AWS (EC2, Lambda, CloudWatch) · Terraform · Grafana
+**DevOps:** Docker · Kubernetes · GitHub Actions · CI/CD
+
+**AI:** LLM APIs · LangChain · Python
 
 **E-commerce:** Magento 2 · Shopify · WooCommerce
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
+---
+
+## 🚀 Featured Development Projects
+
+### 📱 [Noor – Islamic Life Assistant](https://github.com/abdul7y/noor_app)
+Offline-first cross-platform application for everyday Islamic utilities.
+
+`React Native` `TypeScript` `SQLite` `FastAPI`
+
+### 🥘 [Spice & Grill](https://github.com/abdul7y/Spice-Grill)
+Food ordering platform with JWT authentication, customer dashboard, and admin panel.
+
+`MongoDB` `Express` `React` `Node.js`
+
+### 🕶️ AR Space
+Augmented reality platform featuring AI document analysis and multiplayer collaboration.
+
+`Unity` `C#` `ARCore/ARKit` `Photon`
+
+### 🔁 CI/CD Pipeline for MERN
+Dockerized React and Express application with automated testing, builds, and Kubernetes deployment.
+
+`Docker` `GitHub Actions` `Kubernetes`
 
 ---
 
-## 📫 Get in Touch
+## 🛠️ Technologies & Tools
 
-Open to remote full-time full-stack roles and collaboration.
-Email: [abdullahyamin456@gmail.com](mailto:abdullahyamin456@gmail.com)
+**Creative & Video Production**
+
+Video Editing · Post-Production · Storytelling · Motion Graphics · Sound Design · Color Grading
+
+**Development**
+
+TypeScript · JavaScript · Python · React · Next.js · Node.js · FastAPI
+
+**Tools & Platforms**
+
+Git · GitHub · Docker · Linux · Adobe Creative Cloud
+
+---
+
+## 📫 Let's Connect
+
+Open to video editing collaborations, ongoing content production projects, and creative opportunities.
+
+📧 Email: [abdullahyamin456@gmail.com](mailto:abdullahyamin456@gmail.com)
+
+💼 LinkedIn: [linkedin.com/in/imabd456](https://linkedin.com/in/imabd456)
+
+🌐 GitHub: [github.com/abdul7y](https://github.com/abdul7y)
+
+---
+
+### 🎬 Let's create something worth watching.
